@@ -1,0 +1,63 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.watch {
+    background-color: white;
+    width: 350px;
+    padding: 20px;
+    margin: 30px auto;
+    border: 2px solid black;
+    border-radius: 15px;
+    animation: appear 2s;
+    transition: transform 0.5s;
+}
+
+.watch:hover {
+    transform: scale(1.05);
+}
+
+.watch img {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+    transition: transform 0.5s;
+}
+
+.watch img:hover {
+    transform: rotate(15deg) scale(1.1);
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.5s, transform 0.5s;
+}
+
+button:hover {
+    background-color: green;
+    transform: scale(1.1);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
